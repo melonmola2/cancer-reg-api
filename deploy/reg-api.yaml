@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: ghcr.io/melonmola2/cancer-reg-api:IMAGE_TAG
+        image: ghcr.io/melonmola2/cancer-reg-api:088d688e94c448bb04c242640e1f7bf8fd87a73f
         env:
         - { name: MLFLOW_TRACKING_URI, value: "http://172.31.40.16:5000" }
         - { name: MODEL_URI, value: "models:/s20225198-cancer@champion" }
